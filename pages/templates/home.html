@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Home | My Library{% endblock %}
+
+{% block content %}
+<div class="text-center py-5">
+  <h1 class="fw-bold display-4 mb-3 text-warning">WELCOME</h1>
+  <p class="lead text-light mb-4">
+    Discover stories, explore knowledge, and borrow books with ease.  
+    Your journey into the world of reading starts here.
+  </p>
+  <a href="{% url 'catalog' %}" class="btn btn-primary btn-lg shadow">Explore Catalog</a>
+</div>
+
+<hr class="my-5">
+<div class="row text-center g-4">
+  <div class="col-md-4">
+    <div class="card bg-dark text-light h-100 shadow-lg border-0">
+      <div class="card-body">
+        <h3 class="text-warning">📖 Vast Collection</h3>
+        <p>From timeless classics to modern literature, browse a wide range of books at your fingertips.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card bg-dark text-light h-100 shadow-lg border-0">
+      <div class="card-body">
+        <h3 class="text-success">🔎 Easy Access</h3>
+        <p>Search, borrow, and return books seamlessly with our user-friendly system.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card bg-dark text-light h-100 shadow-lg border-0">
+      <div class="card-body">
+        <h3 class="text-info">🤝 Community</h3>
+        <p>Join fellow readers, students, and researchers in sharing the love of reading.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="my-5">
+<div class="text-center">
+  <h2 class="fw-bold text-warning">Start Your Reading Journey Today!</h2>
+  <p class="text-light">Browse the catalog, borrow a book, and immerse yourself in the world of stories.</p>
+  <a href="{% url 'about' %}" class="btn btn-outline-light btn-lg mt-3 shadow">Learn More About Us</a>
+</div>
+{% endblock %}
